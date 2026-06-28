@@ -78,8 +78,8 @@ def generate_submission(jd_path, candidates_path, output_csv):
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
     submission_df.to_excel(output_path, index=False)
     
-    print(f"\n✅ Processing complete!")
-    print(f"📊 Saved {len(submission_df)} ranked candidates to: {output_path}")
+    print("\nProcessing complete!")
+    print(f"Saved {len(submission_df)} ranked candidates to: {output_path}")
 
 if __name__ == "__main__":
     JD_PATH = r"d:\Projects\INDIA RUNS\[PUB] India_runs_data_and_ai_challenge\India_runs_data_and_ai_challenge\job_description.docx"
