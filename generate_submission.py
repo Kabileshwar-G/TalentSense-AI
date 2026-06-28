@@ -3,6 +3,7 @@ import time
 import json
 import gzip
 import csv
+import pandas as pd
 
 from app.parser.jd_parser import parse_jd, read_jd_file
 from app.parser.resume_parser import parse_official_candidate
