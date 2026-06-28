@@ -59,14 +59,26 @@ def generate_submission(jd_path, candidates_path, output_csv):
     # Break ties deterministically if needed by cand ID (although rare for float precision)
     # The submission spec requires non-increasing scores.
     
-    os.makedirs(os.path.dirname(output_csv), exist_ok=True)
-    with open(output_csv, "w", newline="", encoding="utf-8") as f:
-        writer = csv.writer(f)
-        writer.writerow(["candidate_id", "rank", "score", "reasoning"])
-        for rank, r in enumerate(top_100, 1):
-            writer.writerow([r["candidate_id"], rank, round(r["score"], 4), r["reasoning"]])
+    # Prepare data for Excel
+    submission_data = []
+    for rank, r in enumerate(top_100, 1):
+        submission_data.append({
+            "candidate_id": r["candidate_id"],
+            "rank": rank,
+            "score": round(r["score"], 4),
+            "reasoning": r["reasoning"]
+        })
             
-    print(f"Submission generated at {output_csv} in {time.time() - start_time:.2f} seconds.")
+    # Create final submission dataframe
+    submission_df = pd.DataFrame(submission_data)
+    
+    # Save to Excel
+    output_path = os.path.join("outputs", "submission.xlsx")
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    submission_df.to_excel(output_path, index=False)
+    
+    print(f"\n✅ Processing complete!")
+    print(f"📊 Saved {len(submission_df)} ranked candidates to: {output_path}")
 
 if __name__ == "__main__":
     JD_PATH = r"d:\Projects\INDIA RUNS\[PUB] India_runs_data_and_ai_challenge\India_runs_data_and_ai_challenge\job_description.docx"

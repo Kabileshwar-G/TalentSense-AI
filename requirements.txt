@@ -5,4 +5,4 @@ PyMuPDF
 pandas
 scikit-learn
 python-docx
-openpyxl
+openpyxlopenpyxl
