@@ -1,0 +1,24 @@
+
+Job Title: Senior Backend Engineer
+Location: Remote
+Experience Required: 5+ years
+
+Responsibilities:
+- Design, build, and maintain efficient, reusable, and reliable Python code.
+- Integration of user-facing elements developed by front-end developers with server side logic.
+- Building robust RESTful APIs using FastAPI or Django.
+- Manage deployment and orchestration using Docker and Kubernetes.
+- Work closely with data science teams to deploy machine learning models.
+
+Required Skills:
+- Python
+- FastAPI or Django
+- SQL and NoSQL databases (PostgreSQL, MongoDB)
+- Docker, Kubernetes
+- AWS (EC2, S3, Lambda)
+- Git, CI/CD pipelines
+- Strong understanding of REST architecture
+
+Preferred Skills:
+- Experience with gRPC
+- Knowledge of Machine Learning concepts

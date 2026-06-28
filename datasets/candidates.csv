@@ -1,0 +1,6 @@
+candidate_id,name,years_experience,skills,projects,behavioral_score,career_progression
+C001,Alice Smith,6,"Python, Django, PostgreSQL, Docker, AWS, CI/CD",Built a scalable e-commerce backend handling 10k requests/sec.,0.85,Steady growth from Junior to Senior Developer.
+C002,Bob Johnson,3,"Java, Spring Boot, MySQL, AWS",Developed internal dashboard APIs.,0.7,Mid-level developer.
+C003,Charlie Lee,8,"Python, FastAPI, Kubernetes, MongoDB, Machine Learning, gRPC, AWS",Architected a microservices-based recommendation engine.,0.95,Promoted to Tech Lead in previous role.
+C004,Diana Ross,4,"Python, Flask, SQL, Docker",Maintained legacy backend systems.,0.75,Consistent mid-level contributor.
+C005,Eve Adams,5,"JavaScript, Node.js, Express, MongoDB, Docker, AWS",Backend for a real-time chat application.,0.8,Senior Backend Developer (Node ecosystem).

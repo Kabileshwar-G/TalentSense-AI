@@ -1,0 +1,12 @@
+{
+  "python": [
+    "django",
+    "flask",
+    "fastapi"
+  ],
+  "aws": [
+    "ec2",
+    "lambda",
+    "s3"
+  ]
+}
